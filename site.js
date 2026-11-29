@@ -10,7 +10,7 @@
     measurement: { short: 'Measurement author copy', full: 'Author copy: Enhanced Magnetic Resolution in Elliptical Planar Hall Effect Sensors via Non-Collinear Anisotropy Engineering (Measurement, 2027)' },
     shape: { short: 'Shape-anisotropy preprint', full: 'Preprint: Shape anisotropy in patterned soft ferromagnets is constant only above a crossover field (under review at Advanced Electronic Materials)' },
     array: { short: 'Array preprint', full: 'Preprint: Enhancing Super-Resolution Fidelity through Physics-Guided Multi-View Conditioning (under review at Array)' },
-    mad: { short: 'MAD-optimization manuscript', full: 'Manuscript: Multi-Objective Optimization of Magnetic Anomaly Detection with Planar Hall Effect Sensors (under review at IEEE Sensors Journal)' },
+    mad: { short: 'MAD-optimization manuscript', full: 'Manuscript: Multi-Objective Optimization of Magnetic Anomaly Detection with Planar Hall Effect Sensors (under review at Measurement: Sensors)' },
     bina2025talk: { short: 'BINA 2025 slides', full: 'Talk slides: Multi-Functional Flexible Planar Hall Effect Sensors (BINA Conference 2025)' },
     klabina2026: { short: 'KLA-BINA 2026 slides', full: 'Talk slides: Flexible Spintronics Under Strain (KLA-BINA Seminar 2026)' },
     mmm2025talk: { short: 'MMM-Intermag 2025 slides', full: 'Talk slides: Multi-Functional Flexible Planar Hall Effect Sensors (2025 Joint MMM-Intermag)' },
